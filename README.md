@@ -20,6 +20,6 @@ samples, guidance on mobile development, and a full API reference.
 
 ## License
 
-This project is licensed under the [MITNC-1.0 (MIT + NO CLAUDE License)](LICENSE) — see [LICENSE](LICENSE).
+This project is licensed under the [MITNC-1.1 (MIT + No Capture License)](LICENSE) — see [LICENSE](LICENSE).
 
 Copyright (c) 2026 w-PiaoPiao
